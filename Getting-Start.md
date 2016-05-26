@@ -18,12 +18,12 @@ LICENSE  README.md  cluster  requirements.txt  scripts  setup.py  static  templa
 ```
 
 If you can't run `ls`, you need to edit your System Environment Variables.<br>
-Go to Start Menu<br>
-Search `edit the system environment variables`<br>
-Click on `Environment Variables`<br>
-Find PATH in the second box and select Edit<br>
-Click New and put in `C:\cygwin64` or `C:\cygwin` (whichever one you have)
-Ok out of everything and restart your command prompt.
+1. Go to Start Menu<br>
+2. Search `edit the system environment variables`<br>
+3. Click on `Environment Variables`<br>
+3. Find PATH in the second box and select Edit<br>
+4. Click New and put in `C:\cygwin64` or `C:\cygwin` (whichever one you have)
+5. Ok out of everything and restart your command prompt.
 
 ### Using the command prompt
 We will be using the command prompt to navigate directories (folders), open `Atom`, and run `python`.
