@@ -27,6 +27,7 @@ When you first open up the command prompt, it will start you in your user's `Hom
 
 Learn these simple commands (always lowercase):
 1. `ls` - lists the contents of the current working directory
+
 2. `cd` - change directory to a path relative to your current working directory or an absolute path
     ```bash
     #This is a relative path. .. means go up one. 
@@ -39,6 +40,7 @@ Learn these simple commands (always lowercase):
     $ cd C:\Python27\
     # Worth noting that while in windows you use \ not / for paths.
     ```
+
 3. `mkdir` - make a new folder
     ```bash
     # This makes a new folder called newfolder
