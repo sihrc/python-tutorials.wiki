@@ -19,13 +19,18 @@ LICENSE  README.md  cluster  requirements.txt  scripts  setup.py  static  templa
 
 If you can't run `ls`, you need to edit your System Environment Variables.<br>
 Go to Start Menu<br>
-Search edit system environment variables <br>
+Search `edit the system environment variables`<br>
+Click on `Environment Variables`<br>
+Find PATH in the second box and select Edit<br>
+Click New and put in `C:\cygwin64` or `C:\cygwin` (whichever one you have)
+Ok out of everything and restart your command prompt.
 
 ### Using the command prompt
 We will be using the command prompt to navigate directories (folders), open `Atom`, and run `python`.
 When you first open up the command prompt, it will start you in your user's `Home` directory. That's usually something like `C:\Users\<username>\`.
 
 Learn these simple commands (always lowercase):
+
 1. `ls` - lists the contents of the current working directory
 
 2. `cd` - change directory to a path relative to your current working directory or an absolute path
