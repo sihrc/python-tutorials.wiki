@@ -1,5 +1,5 @@
 ## Getting Started
-1. Download [Anaconda](https://www.continuum.io/downloads) for Python 2.7
+1. Download [Anaconda](http://conda.pydata.org/miniconda.html) for Python 2.7
 2. Download [Atom](https://atom.io/) (Text editor we will be using)
 3. Download [Cygwin](https://cygwin.com/install.html) (More universally accepted commands in the command prompt)
 
