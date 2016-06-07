@@ -22,7 +22,7 @@ If you can't run `ls`, you need to edit your System Environment Variables.<br>
 2. Search `edit the system environment variables`<br>
 3. Click on `Environment Variables`<br>
 3. Find PATH in the second box and select Edit<br>
-4. Click New and put in `C:\cygwin64` or `C:\cygwin` (whichever one you have)<br>
+4. Click New and put in `C:\cygwin64\bin` or `C:\cygwin\bin` (whichever one you have)<br>
 5. Ok out of everything and restart your command prompt.
 
 ### Using the command prompt
