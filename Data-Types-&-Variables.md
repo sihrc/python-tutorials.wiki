@@ -161,6 +161,7 @@ This is what we call **int division**. When Python divides 2 `int`s, it will ret
 4.1666666667
 ```
 
+### Homework
 For homework, keep playing with all the other datatypes. Figure out what mathematical operations you can perform on them, or what other functionalities they have.
 Be able to:
  - `str` - copy a word `n` times, shift all the characters by 1 in the alphabet, get substrings
