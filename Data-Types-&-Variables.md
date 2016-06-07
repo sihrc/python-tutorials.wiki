@@ -29,7 +29,7 @@ For the time being, we will largely be working with the first four.
 It is worth noting that values in Python are **dynamically** typed, as opposed to statically typed. 
 This means values do not have to be instantiated or declared with a specific type. Python will *dynamically* determine the type.
 
-###### Numerics
+##### Numerics
 Numeric types are ones you should already be familiar with if you know basic mathematics.
 These types hold numeric values in Python.
 
@@ -38,7 +38,7 @@ These types hold numeric values in Python.
 - float - floating point numbers (numbers with decimal values)
 - complex - you know, complex. our numbers with imaginary parts.
 
-###### Sequences
+##### Sequences
 Sequences are data types that are sequences *any* type. For example, a few simple ones are `list` and `set`.
 A `list` is a sequence of other data types that you can add to, remove from, etc. A `set` is simply a `list` of unique values and has additional functionality of set mathematics (union, difference, etc).
 ```
@@ -81,7 +81,7 @@ Another very important sequence type is `str`, which stands for string. A string
 
 Those are the sequences you will probably be working with for now. There are more (not many more) that you can learn about here: https://docs.python.org/2/library/stdtypes.html.
 
-#### Mappings
+##### Mappings
 Remember how we mentioned `dicts` before? Mappings are basically just dicts - short for dictionary. As the word suggests, a Python dictionary is a simple mapping: key-value pair. A dictionary can help you look up a `value` for a corresponding `key`.
 ```
 >> dict() # creates an empty dict
@@ -101,7 +101,7 @@ Dictionaries can do this in 1 operation! It does this by **hashing**. Hashing is
 Now, the dictionary can just use this number as an index in a list. To look up a specific key-value pair, it will simply re-hash the key the same way and look up that index in the list.
 As a result, dictionary `keys` much be values that are hashable. Usually, these are values that Python can generate a hash for consistently - meaning, types that are **immutable**. `lists` for example, cannot be hashed because they can contain any number of elements of any value at any time.
 
-#### File Objects
+##### File Objects
 File objects allow you to interact with files on your system.
 You use the built-in python function `open` to gain access to a file.
 You can't have multiple people writing to a file at the same time (conflicts and such. you can't write the same memory location at the same time), so it is important to deal with opening files in a very specific and safe way.
