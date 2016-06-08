@@ -39,7 +39,7 @@ These types hold numeric values in Python.
 - complex - you know, complex. our numbers with imaginary parts.
 
 ##### Sequences
-Sequences are data types that are sequences *any* type. For example, a few simple ones are `list` and `set`.
+Sequences are data types that are sequences of *any* type. For example, a few simple ones are `list` and `set`.
 A `list` is a sequence of other data types that you can add to, remove from, etc. A `set` is simply a `list` of unique values and has additional functionality of set mathematics (union, difference, etc).
 ```
 >> [1,2,3,4,5] # is a list
